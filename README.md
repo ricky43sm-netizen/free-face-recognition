@@ -9,6 +9,7 @@ Check the likelihood that two faces belong to the same person. You will get a co
 > **Note**
 >
 > This SDK is fully on-premise, processing all happens on hosting server and no data leaves server and world Top 1 Free FaceSDK.
+<img width="1884" height="864" alt="2026-12-04 12_29_33-Clipboard" src="https://github.com/user-attachments/assets/9b4c92f3-ad4d-4f2b-9338-9da30dee5dbe" />
 
 ## Table of Contents
 
