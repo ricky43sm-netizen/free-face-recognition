@@ -3,7 +3,7 @@
    
 </div>
 
-## Welcome to the [MiniAiLive](https://www.viante.ai/)!
+## Welcome to the [VianteAI](https://www.viante.ai/)!
 Check the likelihood that two faces belong to the same person. You will get a confidence score and thresholds to evaluate the similarity. Feel free to use our VianteAI Open Source Face Recognition Windows SDK.
 
 > **Note**
@@ -41,16 +41,12 @@ Check the likelihood that two faces belong to the same person. You will get a co
 2. **Install the On-premise Server:**
 
    Run the installer and follow the on-screen instructions to complete the installation.
-   <div align="center">
-      <img src="https://github.com/MiniAiLive/Open-Source-Face-Recognition-Windows/blob/main/images/1.png?raw=true" width="450" />
-   </div>
+   
 
 3. **Verify Installation:**
 
    After installation, verify that the On-premise Server is correctly installed by checking the task manager:
-   <div align="center">
-      <img src="https://github.com/MiniAiLive/Open-Source-Face-Recognition-Windows/blob/main/images/3.png?raw=true" width="450" />
-   </div>
+   
 
 ## FaceSDK API Details
 
@@ -97,7 +93,7 @@ We have included a Gradio demo to showcase the capabilities of our Face Recognit
    First, you need to install Gradio. You can do this using pip:
 
    ```sh
-   git clone https://github.com/MiniAiLive/FaceRecognition-Windows.git
+   git clone https://github.com/viante-ai/face-recognition-sdk.git
    pip install -r requirement.txt
    cd gradio
    ```
