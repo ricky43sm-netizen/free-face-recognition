@@ -16,7 +16,6 @@ Check the likelihood that two faces belong to the same person. You will get a co
 
 - [Installation Guide](#installation-guide)
 - [API Details](#api-details)
-- [Gradio Demo](#gradio-demo)
 - [Python Test API Example](#python-test-api-example)
 
 ## FaceSDK Installation Guide
