@@ -1,5 +1,5 @@
 <div align="center">
-   <h1>Open Source Face Recognition SDK</h1>
+   <h1>Free Face Recognition SDK</h1>
    
 </div>
 
