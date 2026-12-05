@@ -144,3 +144,18 @@ try:
 
 except requests.exceptions.RequestException as e:
     print('An error occurred:', e)```
+
+<div align="center">
+
+### Viante.ai
+
+**Advanced Facial Recognition. Intelligent Biometrics.**
+
+AI-Powered Face Recognition Technology for Windows Server
+
+[Official Website](https://viante.ai) ·
+[NIST FRTE 1:1 Benchmark](https://pages.nist.gov/frvt/html/frvt11.html)
+
+Copyright © 2026 Viante.ai
+
+</div>
