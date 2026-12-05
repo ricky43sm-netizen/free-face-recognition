@@ -44,8 +44,6 @@ Check the likelihood that two faces belong to the same person. You will get a co
    Run the installer and follow the on-screen instructions to complete the installation.
    <img width="500" height="388" alt="Screenshot 2026-12-05 014642" src="https://github.com/user-attachments/assets/f39f60c9-4dd1-4fa0-b576-4da6bd55a96f" />
 
-   <img width="498" height="388" alt="Screenshot 2026-12-05 014740" src="https://github.com/user-attachments/assets/d1a5a990-a437-46d9-a7d7-e0e38e893e92" />
-
 3. **Verify Installation:**
 
    After installation, verify that the On-premise Server is correctly installed by checking the task manager:
