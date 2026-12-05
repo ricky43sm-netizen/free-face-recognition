@@ -80,6 +80,9 @@ Check the likelihood that two faces belong to the same person. You will get a co
 ### Response
 
 The API returns a JSON object with the recognized details from the input Face image. Here is an example response:
+<img width="1911" height="959" alt="2026-12-05 02_24_36-Clipboard" src="https://github.com/user-attachments/assets/3c7118bc-bc7f-4623-b3a6-feccd1295b10" />
+<img width="1910" height="955" alt="2026-12-05 02_26_10-Clipboard" src="https://github.com/user-attachments/assets/06bbb2cb-1e62-496e-957c-1dd052d7d88f" />
+
    <div align="center">
       <img src="https://github.com/user-attachments/assets/e05be690-f474-4ad5-b800-ea64ee763461" />
    </div>
