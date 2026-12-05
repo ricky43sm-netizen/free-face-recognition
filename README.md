@@ -14,7 +14,7 @@
 
 The **VianteAI Face Recognition SDK** provides HTTP API endpoints for face detection, facial attribute analysis, and face matching. It is designed for on-premises deployment, allowing image processing to run on your own server.
 
-Use the SDK to compare two face images and receive a similarity result that can be evaluated against thresholds appropriate for your application.
+**It provides face attributes like Age, Gender, emotion, glasses, mask, headphone and so on. Also, use the SDK to compare two face images and receive a similarity result that can be evaluated against thresholds appropriate for your application.**
 
 ### Key characteristics
 
@@ -30,7 +30,7 @@ Use the SDK to compare two face images and receive a similarity result that can 
 
 ## Face Recognition Technology Evaluation (FRTE)
 
-### 1:1 Verification
+### 1:1 Verification Ranked Top 1
 
 The project README includes the following FRTE 1:1 verification leaderboard result:
 
